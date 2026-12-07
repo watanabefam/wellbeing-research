@@ -9,7 +9,7 @@ Evidence-weighted research syntheses on attention, meditation, and the virtue/we
 | # | Document | Question | Scope |
 |---|---|---|---|
 | 1 | [`attention-and-virtue.md`](attention-and-virtue.md) | What does the evidence say about improving sustained attention, and what does virtue ethics add that the science cannot? | Cognitive psychology, behavioural science, neuroscience, virtue ethics · 66 sources · 18 sections |
-| 2 | [`meditation.md`](meditation.md) | What are the best meditation techniques — and which of them can a Catholic practice with a clear conscience? | Contemplative neuroscience, clinical psychology, Catholic moral theology · 35 sources · 12 sections |
+| 2 | [`meditation.md`](meditation.md) | What are the best meditation techniques — and which of them can a Catholic practice with a clear conscience? | Contemplative neuroscience, clinical psychology, Catholic moral theology · 37 sources · 12 sections |
 
 Both documents share one house style: a `Rung:` provenance line, hedged effect sizes, a graded evidence table, a convergence/research-protocol section, and a numbered source ledger with DOIs verified in the final round.
 
@@ -32,7 +32,7 @@ Contents: what attention is (§1) · the ego-depletion collapse (§2) · physiol
 
 ## 2. Best Practice in Meditation
 
-**File:** [`meditation.md`](meditation.md) · **Rung 2** · 35 verified sources, including *Orationis Formas* (CDF, 1989), *Verbum Domini* (2010), and the *Catechism* §§2697–2728
+**File:** [`meditation.md`](meditation.md) · **Rung 2** · 37 verified sources, including *Orationis Formas* (CDF, 1989), *Verbum Domini* (2010), and the *Catechism* §§2697–2728
 
 The questions are badly posed, and getting clear about why is most of the work.
 

@@ -5,7 +5,7 @@
 > A research synthesis and implementation manual — companion to [`attention-and-virtue.md`](attention-and-virtue.md).
 >
 > **Rung: 2** — CiteKit MCP (OpenAlex, Europe PMC, PubMed, Crossref, ERIC, DOAJ) + primary-source web retrieval of magisterial documents.
-> Seven converging rounds; 35 verified sources, including the CDF letter *Orationis Formas* (1989), *Verbum Domini* (2010), and the *Catechism* §§2697–2728.
+> Eight converging rounds; 37 verified sources, including the CDF letter *Orationis Formas* (1989), *Verbum Domini* (2010), and the *Catechism* §§2697–2728.
 >
 > Repository: <https://github.com/watanabefam/wellbeing-research>
 
@@ -318,20 +318,20 @@ The pattern in that table is the paper's actual thesis: **at the level of techni
 
 **Rungs attempted.** Rung 1 (host-native: the CiteKit MCP server, used directly for multi-source discovery across OpenAlex, Europe PMC, PubMed, Crossref, ERIC and DOAJ). Rung 2 (scholarly APIs: keyless OpenAlex `works` queries for DOI verification and abstract reconstruction, Europe PMC REST for abstracts OpenAlex lacked). Rung 3 (primary-source retrieval: `web_fetch` and `curl` against `vatican.va` for *Orationis Formas*, *Verbum Domini*, and the Catechism; `contemplativeoutreach.org` for the Centering Prayer guidelines). Rung 4 not needed.
 
-**Rounds run (7).** (1) Broad landscape: MBSR meta-analyses, FA vs OM, retreats, LKM, adverse effects. (2) Effect-size extraction: Goyal, Sedlmeier, Hofmann, Van Dam. (3) Mechanism: neuroimaging ALE, attenuation, resource allocation. (4) Catholic tradition: *Orationis Formas*, CCC §§2697–2728, *Verbum Domini* 86–87, centering prayer, Selah. (5) Dose-response and practice characteristics: Bowles 2022/2025, Cearns 2023, Goldberg 2026. (6) Risks: Pauly, digital adverse events, delusion-like ideation. (7) Convergence check and DOI verification of all 35 sources against OpenAlex.
+**Rounds run (8).** (1) Broad landscape: MBSR meta-analyses, FA vs OM, retreats, LKM, adverse effects. (2) Effect-size extraction: Goyal, Sedlmeier, Hofmann, Van Dam. (3) Mechanism: neuroimaging ALE, attenuation, resource allocation. (4) Catholic tradition: *Orationis Formas*, CCC §§2697–2728, *Verbum Domini* 86–87, centering prayer, Selah. (5) Dose-response and practice characteristics: Bowles 2022/2025, Cearns 2023, Goldberg 2026. (6) Risks: Pauly, digital adverse events, delusion-like ideation. (7) Convergence check and DOI verification of all sources against OpenAlex. (8) A final saturation probe for missed high-certainty work — which returned no new technique-level findings, only two registered protocols ([36], [37]) that define what the field is still waiting for.
 
-**Convergence criteria (satisfied).**
-1. *Saturation*: rounds 6 and 7 added no new high-certainty technique-level findings; only qualification, risk data, and doctrinal precision.
+**Convergence criteria (satisfied at round 7, reconfirmed at round 8).**
+1. *Saturation*: rounds 6, 7 and 8 added no new high-certainty technique-level findings; only qualification, risk data, doctrinal precision, and the two outstanding protocols.
 2. *Cross-lane agreement*: every claim in §8 is supported by ≥ 2 independent lanes (clinical meta-analysis, neuroimaging mechanism, naturalistic dose data, magisterial text).
 3. *Falsification attempts*: the strongest pro-meditation claims (attention improvement, prosociality, style superiority) were each actively tested against the published nulls and were *not* able to survive them.
 4. *Primary-source verification for the doctrinal claims*: every magisterial quotation was retrieved from `vatican.va` and quoted against the retrieved text, not from memory.
 
-**Known gaps.** No field-wide preregistered replication of the dose thresholds; the Catholic practice literature (Examen, Centering Prayer, *lectio divina* as an intervention) is pilot-grade; adverse-event base rates in contemplative Christian practice are unmeasured; almost no RCTs of *lectio divina* exist, which is a gap the tradition should authorise someone to fill.
+**Known gaps.** No field-wide preregistered replication of the dose thresholds — the preregistered RCT that would supply it (10 vs 20 vs 30 vs 4 minutes daily, four weeks) is a registered protocol, not a result [36]; and the prospective cohort that will report adverse-event incidence in naturalistic practice alongside quality of life is likewise still collecting [37]; the Catholic practice literature (Examen, Centering Prayer, *lectio divina* as an intervention) is pilot-grade; adverse-event base rates in contemplative Christian practice are unmeasured; almost no RCTs of *lectio divina* exist, which is a gap the tradition should authorise someone to fill.
 
 ---
 ## 11. Sources
 
-All 35 records below were resolved against OpenAlex and/or Europe PMC during round 7; author, year, venue, and DOI are as returned by those indexes. Magisterial documents were retrieved from `vatican.va` and quoted from the retrieved text.
+All scholarly records below were resolved against OpenAlex and/or Europe PMC during round 7 (round-8 additions [36] and [37] resolved in round 8); author, year, venue, and DOI are as returned by those indexes. Magisterial documents were retrieved from `vatican.va` and quoted from the retrieved text.
 
 ### Scholarly sources
 
@@ -405,6 +405,10 @@ All 35 records below were resolved against OpenAlex and/or Europe PMC during rou
 
 **[35]** Solomonova E, et al. (2025). "I was trying to save the world": delusion-like ideation and associated impacts reported by Western meditators. *Frontiers in Psychology* 16, 1644684. <https://doi.org/10.3389/fpsyg.2025.1644684>
 
+**[36]** Bowles NI, Burger A, Davies JN, Simpson JA (2025). Examining the dose-response effects of mindfulness meditation interventions on well-being: protocol for a randomized controlled trial. *JMIR Research Protocols* 14, e72786. <https://doi.org/10.2196/72786>
+
+**[37]** Ofori Ward L, Bailey C, Wattanatakulchat P, Stone B, et al. (2026). The effectiveness and exploratory cost-effectiveness of regular meditation for improving quality of life: protocol for a prospective longitudinal cohort study. *JMIR Research Protocols* 15, e85110. <https://doi.org/10.2196/85110>
+
 ---
 
 ## 12. One-page summary
@@ -424,9 +428,9 @@ All 35 records below were resolved against OpenAlex and/or Europe PMC during rou
 Raw research artifacts for this document are archived in [`research/`](research/):
 
 - `research/meditation_rounds.json` — the 16 CiteKit MCP `search_literature` result sets returned during this research (query, ranked records, abstracts where available, DOIs).
-- `research/meditation_doi_verification.json` — the final verification pass: 31 scholarly DOIs sent to OpenAlex, 31 resolved, 0 missing, with the returned title/year/venue/first-author for each.
-- The remaining 4 of the 35 sources are non-scholarly primary sources ([24] *Orationis Formas*, [31] *Catechism*, [32] *Verbum Domini*, [33] Centering Prayer guidelines) and were retrieved directly from their canonical URLs, not from an index.
-- Verification of all 31 scholarly sources was performed with keyless OpenAlex (`https://api.openalex.org/works?filter=doi:...`) and Europe PMC (`https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:"..."`) queries; the quoted magisterial passages can be re-obtained from the URLs in [24], [31], [32].
+- `research/meditation_doi_verification.json` — the round-7 verification pass: 31 scholarly DOIs sent to OpenAlex, 31 resolved, 0 missing, with the returned title/year/venue/first-author for each. The two round-8 additions ([36], [37]) resolved in a separate round-8 query.
+- The remaining 4 are non-scholarly primary sources ([24] *Orationis Formas*, [31] *Catechism*, [32] *Verbum Domini*, [33] Centering Prayer guidelines) and were retrieved directly from their canonical URLs, not from an index.
+- Verification of all 33 scholarly sources was performed with keyless OpenAlex (`https://api.openalex.org/works?filter=doi:...`) and Europe PMC (`https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:"..."`) queries; the quoted magisterial passages can be re-obtained from the URLs in [24], [31], [32].
 - The CiteKit MCP server components are the files in the CiteKit repository's `tools/` directory (`search.mjs`, `fidelity.mjs`, `load-ll.mjs`, `mcp-server.mjs`).
 
 **Corrections log.** Where a remembered DOI failed to resolve, the record was re-derived by title search and the corrected DOI is what appears above; no citation in this document rests on a DOI that was not confirmed against OpenAlex or Europe PMC in the final round.
