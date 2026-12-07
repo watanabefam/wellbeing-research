@@ -1,0 +1,224 @@
+{
+ "checked": 31,
+ "resolved": 31,
+ "missing": [],
+ "records": [
+  {
+   "doi": "10.1037/a0018555",
+   "year": 2010,
+   "venue": "Journal of Consulting and Clinical Psychology",
+   "title": "The effect of mindfulness-based therapy on anxiety and depression: A meta-analytic review.",
+   "first_author": "Stefan G. Hofmann"
+  },
+  {
+   "doi": "10.1001/jamainternmed.2013.13018",
+   "year": 2014,
+   "venue": "JAMA Internal Medicine",
+   "title": "Meditation Programs for Psychological Stress and Well-being: A Systematic Review and Meta-analysis",
+   "first_author": "Madhav Goyal"
+  },
+  {
+   "doi": "10.1016/j.cpr.2010.11.003",
+   "year": 2010,
+   "venue": "Clinical Psychology Review",
+   "title": "Does mindfulness training improve cognitive abilities? A systematic review of neuropsychological findings",
+   "first_author": "Alberto Chiesa"
+  },
+  {
+   "doi": "10.1037/a0028168",
+   "year": 2012,
+   "venue": "Psychological Bulletin",
+   "title": "The psychological effects of meditation: A meta-analysis.",
+   "first_author": "Peter Sedlmeier"
+  },
+  {
+   "doi": "10.1016/j.neubiorev.2016.03.021",
+   "year": 2016,
+   "venue": "Neuroscience & Biobehavioral Reviews",
+   "title": "Functional neuroanatomy of meditation: A review and meta-analysis of 78 functional neuroimaging investigations",
+   "first_author": "Kieran C. R. Fox"
+  },
+  {
+   "doi": "10.3389/fnins.2013.00008",
+   "year": 2013,
+   "venue": "Frontiers in Neuroscience",
+   "title": "Neural mechanisms of attentional control in mindfulness meditation",
+   "first_author": "Peter Malinowski"
+  },
+  {
+   "doi": "10.1146/annurev-clinpsy-021815-093423",
+   "year": 2018,
+   "venue": "Annual Review of Clinical Psychology",
+   "title": "Mindfulness Meditation and Psychopathology",
+   "first_author": "Joseph Wielgosz"
+  },
+  {
+   "doi": "10.1037/a0037249",
+   "year": 2014,
+   "venue": "Journal of Consulting and Clinical Psychology",
+   "title": "Effect of kindness-based meditation on health and well-being: A systematic review and meta-analysis.",
+   "first_author": "Julieta Galante"
+  },
+  {
+   "doi": "10.1007/s10648-014-9258-2",
+   "year": 2014,
+   "venue": "Educational Psychology Review",
+   "title": "Contemplative Education: A Systematic, Evidence-Based Review of the effect of Meditation Interventions in Schools",
+   "first_author": "Lea E. Waters"
+  },
+  {
+   "doi": "10.3389/fpsyg.2015.01693",
+   "year": 2015,
+   "venue": "Frontiers in Psychology",
+   "title": "The effect of loving-kindness meditation on positive emotions: a meta-analytic review",
+   "first_author": "Xianglong Zeng"
+  },
+  {
+   "doi": "10.1007/s12671-014-0329-8",
+   "year": 2014,
+   "venue": "Mindfulness",
+   "title": "A Qualitative Analysis of Experiential Challenges Associated with Meditation Practice",
+   "first_author": "Tim Lomas"
+  },
+  {
+   "doi": "10.1007/s12671-018-0951-y",
+   "year": 2018,
+   "venue": "Mindfulness",
+   "title": "An Exploration of Formal and Informal Mindfulness Practice and Associations with Wellbeing",
+   "first_author": "Kelly Birtwell"
+  },
+  {
+   "doi": "10.1038/s41598-018-20299-z",
+   "year": 2018,
+   "venue": "Scientific Reports",
+   "title": "The limited prosocial effects of meditation: A systematic review and meta-analysis",
+   "first_author": "Ute Kreplin"
+  },
+  {
+   "doi": "10.1007/s12671-019-01279-4",
+   "year": 2019,
+   "venue": "Mindfulness",
+   "title": "Does Mindfulness Meditation Training Enhance Executive Control? A Systematic Review and Meta-Analysis of Randomized Controlled Trials in Adults",
+   "first_author": "Luis Cásedas"
+  },
+  {
+   "doi": "10.1016/j.jpsychores.2016.11.006",
+   "year": 2016,
+   "venue": "Journal of Psychosomatic Research",
+   "title": "Effectiveness of traditional meditation retreats: A systematic review and meta-analysis",
+   "first_author": "Bassam Khoury"
+  },
+  {
+   "doi": "10.1007/s12671-022-01977-6",
+   "year": 2022,
+   "venue": "Mindfulness",
+   "title": "Dose–response Relationship of Reported Lifetime Meditation Practice with Mental Health and Wellbeing: a Cross-sectional Study",
+   "first_author": "Nicholas Bowles"
+  },
+  {
+   "doi": "10.1111/aphw.70063",
+   "year": 2025,
+   "venue": "Applied Psychology Health and Well-Being",
+   "title": "Dose–response effects of reported meditation practice on mental‐health and wellbeing: A prospective longitudinal study",
+   "first_author": "Nicholas Bowles"
+  },
+  {
+   "doi": "10.1007/s12671-026-02787-w",
+   "year": 2026,
+   "venue": "Mindfulness",
+   "title": "Sitting and Active Meditation Practice: Utilization and Associations with Outcomes in Naturalistic and Clinical Trial Data",
+   "first_author": "Simon Benjamin Goldberg"
+  },
+  {
+   "doi": "10.2196/43358",
+   "year": 2023,
+   "venue": "Journal of Medical Internet Research",
+   "title": "The Effects of Dose, Practice Habits, and Objects of Focus on Digital Meditation Effectiveness and Adherence: Longitudinal Study of 280,000 Digital Meditation Sessions Across 103 Countries",
+   "first_author": "Micah Cearns"
+  },
+  {
+   "doi": "10.1016/j.brat.2026.105141",
+   "year": 2026,
+   "venue": "Behaviour Research and Therapy",
+   "title": "Personalized prediction of response to three meditation practices: A randomized controlled trial",
+   "first_author": "Otto Simonsson"
+  },
+  {
+   "doi": "10.1192/bjo.2021.1066",
+   "year": 2021,
+   "venue": "BJPsych Open",
+   "title": "Prevalence, predictors and types of unpleasant and adverse effects of meditation in regular meditators: international cross-sectional study",
+   "first_author": "Luca Pauly"
+  },
+  {
+   "doi": "10.1007/s10943-023-01848-x",
+   "year": 2023,
+   "venue": "Journal of Religion and Health",
+   "title": "The Selah Pilot Study of Spiritual, Mindfulness, and Stress Inoculation Practices on Stress-Related Outcomes Among United Methodist Clergy in the United States",
+   "first_author": "Rae Jean Proeschold‐Bell"
+  },
+  {
+   "doi": "10.1097/jcn.0000000000000849",
+   "year": 2022,
+   "venue": "The Journal of Cardiovascular Nursing",
+   "title": "Effects of Transcendental Meditation on Blood Pressure: A Meta-analysis",
+   "first_author": "Joanne Kraenzle Schneider"
+  },
+  {
+   "doi": "10.1007/s12671-026-02803-z",
+   "year": 2026,
+   "venue": "Mindfulness",
+   "title": "Understanding the Affective and Mental Health Outcomes of Meditation Interventions: The Role of Individual Differences in Self-compassion",
+   "first_author": "Manuella B. Kury"
+  },
+  {
+   "doi": "10.2196/90602",
+   "year": 2026,
+   "venue": "JMIR Mental Health",
+   "title": "Prevalence and Predictors of Self-Reported Adverse Experiences in Digital Meditation Training: 2 Randomized Controlled Trials",
+   "first_author": "Белобородова Полина Михайловна"
+  },
+  {
+   "doi": "10.1007/s12160-016-9844-2",
+   "year": 2016,
+   "venue": "Annals of Behavioral Medicine",
+   "title": "Mindfulness Meditation for Chronic Pain: Systematic Review and Meta-analysis",
+   "first_author": "Lara G. Hilton"
+  },
+  {
+   "doi": "10.1016/j.cpr.2026.102693",
+   "year": 2026,
+   "venue": "Clinical Psychology Review",
+   "title": "The effectiveness of second-generation mindfulness interventions on anxiety and depression: A systematic review and meta-analysis",
+   "first_author": "L. Xu"
+  },
+  {
+   "doi": "10.1162/imag.a.82",
+   "year": 2025,
+   "venue": "Imaging Neuroscience",
+   "title": "Mindfulness, cognition, and long-term meditators: Toward a science of advanced meditation",
+   "first_author": "Sebastian Ehmann"
+  },
+  {
+   "doi": "10.7759/cureus.93355",
+   "year": 2025,
+   "venue": "Cureus",
+   "title": "The Impact of Vipassana Meditation on Health and Well-Being: A Systematic Review of Current Evidence",
+   "first_author": "Selvaraj Giridharan"
+  },
+  {
+   "doi": "10.3389/fpsyg.2021.720824",
+   "year": 2021,
+   "venue": "Frontiers in Psychology",
+   "title": "The Effectiveness of a Centering Meditation Intervention on College Stress and Mindfulness: A Randomized Controlled Trial",
+   "first_author": "Stephanie Dorais"
+  },
+  {
+   "doi": "10.3389/fpsyg.2025.1644684",
+   "year": 2025,
+   "venue": "Frontiers in Psychology",
+   "title": "“I was trying to save the world”: delusion-like ideation and associated impacts reported by Western practitioners of Buddhist meditation",
+   "first_author": "Elizaveta Solomonova"
+  }
+ ]
+}
