@@ -3,7 +3,9 @@
 ## What four disciplines — cognitive psychology, behavioural science, neuroscience, and virtue ethics — actually agree on about improving focus
 
 > A research synthesis and implementation manual.
-> Evidence gathered via CiteKit (OpenAlex, Crossref, Europe PMC, PubMed, DOAJ, ERIC) plus web search, in five converging rounds.
+>
+> **Rung: 2** — CiteKit CLI (OpenAlex, Europe PMC, PubMed, Crossref, ERIC, DOAJ) + web search.
+> Five converging rounds; 66 sources; effect sizes reported with their caveats.
 
 ---
 
@@ -42,13 +44,13 @@ There is a fourth system that the older literature underweights and the newer li
 
 Three findings are robust enough to build on:
 
-- **Sustained attention is effortful and metabolically visible.** Frontal theta (midline, ~4–8 Hz) tracks attentional control demand and predictably degrades over a demanding task; parietal P3 amplitude/latency tracks the allocation of resources to the target stream. Interventions that genuinely improve sustained attention show up in these signals, which is a useful filter against self-report-only claims [2].
-- **The default mode network is the mind-wandering engine.** When external task demands drop, DMN activity rises and attention drifts inward. Mindfulness training appears to reduce DMN activity both during practice and at rest — one of the cleaner mechanistic findings in the contemplative-science literature [3].
+- **Sustained attention is effortful and neurally visible.** Frontal theta (midline, ~4–8 Hz) tracks attentional control demand, and parietal P3 amplitude/latency tracks the allocation of resources to the target stream; both are sensitive to time-on-task. Interventions that genuinely improve sustained attention tend to show up in these signals, which is a useful filter against self-report-only claims [2].
+- **The default mode network is the mind-wandering engine.** When external task demands drop, DMN activity rises and attention drifts inward. Meditators in the reviewed studies showed less DMN activity, including at rest — one of the cleaner mechanistic findings in the contemplative-science literature, though the samples are small [3].
 - **Task-switching has a real, measurable cost.** Alternating between tasks carries a reconfiguration cost of hundreds of milliseconds and elevated error rates, and it does not vanish with practice [4]. This is the laboratory foundation for the 'attention residue' problem in Section 5.
 
 ### 1.3 Two myths worth killing early
 
-- **'The human attention span has fallen to eight seconds.'** This number has no traceable empirical source; the widely cited 2015 Microsoft/Statistic Brain claim is not a study. What the literature actually shows is that *lecture* attention follows a characteristic waxing-and-waning structure (decline onset ~10–15 minutes), and that this is a property of the instructional format, not evidence of civilisational decline [5]. Treat 'attention span' as a rhetorical device, not a variable.
+- **'The human attention span has fallen to eight seconds.'** This number circulates as a 2015 marketing statistic (Microsoft/Statistic Brain) with no traceable peer-reviewed source, and no accepted scientific definition of 'attention span' exists for it to measure. What the literature actually documents is a characteristic waxing-and-waning structure in *lectures* and other passive formats — decline onset in the range of ~10–20 minutes, with recovery and re-engagement — which is a property of the format and of adult vigilance, not evidence of civilisational decline [5]. Treat 'attention span' as a rhetorical device, not a variable.
 - **'Willpower is a muscle that fatigues.'** See Section 2.
 
 ---
@@ -59,7 +61,7 @@ This is the single most important correction in the field, and getting it right 
 
 **The old model.** Baumeister and colleagues proposed that self-control draws on a limited general resource, depleted by prior exertion — the 'muscle' metaphor. A 2010 meta-analysis reported a medium effect (d ≈ 0.62) [62], and the model became the theoretical backbone of an entire self-help industry.
 
-**What happened.** When 23 laboratories ran a preregistered, standardized replication protocol on 2,141 participants, the effect was d = 0.04, 95% CI [−0.07, 0.15] — indistinguishable from zero [6]. Further independent replications and meta-analytic re-analysis with bias correction converged on the same conclusion [7]. The resource model, as stated, is not supported.
+**What happened.** When 23 laboratories ran a preregistered, standardized replication protocol on 2,141 participants, the effect was d = 0.04, 95% CI [−0.07, 0.15] — indistinguishable from zero [6]. A separate series of meta-analytic tests, including bias-correction analyses, reached the same conclusion [7]. The resource model, as stated, is not supported.
 
 **What replaced it — and this is the productive part.** The failures forced a better theory: self-control is not a fuel, it is a **set of strategies deployed across a timeline**. Duckworth, Gendler and Gross's process model organises these by *when* they act relative to the developing impulse [8]:
 
@@ -74,7 +76,7 @@ Two empirical facts make this the right frame:
 - **Trait self-control predicts better outcomes mostly through *less* effortful inhibition, not more.** Across six studies (N = 2,274), habits mediated the relationship between trait self-control and outcomes — people high in self-control report *fewer* struggles, because their behaviour is automatised and their environments are arranged [9]. A separate meta-analysis of 102 studies (N = 32,648) points the same way: associations between trait self-control and behaviour were *stronger for automatic than for controlled behaviour*, and the authors read this as evidence against the inhibition-centric model, noting their own assumptions 'warrant empirical testing' [10].
 - **People who report high self-regulatory success are not resisting more; they are using the right strategy for the right conflict.** In 14,067 experience-sampled self-control conflicts, strategy effectiveness depended on conflict type — inhibition, initiation, and persistence each reward different moves — and 'strategy–situation fit' predicted success [11].
 
-**Practical consequence.** Stop trying to win the moment. The four highest-leverage levers are all *pre-emptive*: change the situation (Section 6), pre-commit (Section 8), build the habit so the behaviour stops requiring a decision (Section 9), and align the task with autonomous motivation so the conflict doesn't arise (Section 7).
+**Practical consequence.** Stop trying to win the moment. The four highest-leverage levers are all *pre-emptive*: change the situation (Section 6), pre-commit (Section 8), build the habit so the behaviour stops requiring a decision (Section 9), and align the task with autonomous motivation so the conflict doesn't arise (Section 11).
 
 ---
 
@@ -86,23 +88,23 @@ Before any strategy: the hardware sets the ceiling.
 
 - **Sleep restriction impairs cognition broadly but selectively.** Across 61 studies / 71 populations, restricted sleep produced g = −0.383 overall, with the largest deficits in **sustained attention (g = −0.409)** and executive function (g = −0.324), and smaller effects on long-term memory (g = −0.192) [12].
 - **A single bad night is enough to show up specifically in vigilance.** Meta-analysis of 44 studies: one night restricted to 2–6 h increased subjective sleepiness (SMD = 0.986), slowed sustained-attention reaction times (SMD = 0.512) and increased attentional lapses (SMD = 0.489) — with *no* reliable effect on working memory or inhibitory control [13].
-- **The mechanism is hippocampal, not just 'tiredness'.** Sleep deprivation selectively disrupts hippocampal encoding of new episodic information while leaving (some) prefrontal-dependent encoding intact — the reason a sleep-deprived study session feels productive and consolidates nothing [14].
+- **The mechanism is hippocampal, not just 'tiredness'.** Sleep deprivation selectively disrupts hippocampal encoding of new episodic information — which is why a sleep-deprived study session can feel productive while consolidating little [14].
 - **Consistency may matter as much as duration.** Variability in sleep timing and duration is associated with poorer cognitive function across domains, with small but consistent associations [15]. The practical translation: a stable wake time is a load-bearing intervention, not a nicety.
 - **Consensus floor:** adults should get ≥7 h per night on a regular schedule [16].
 
 ### 3.2 Movement
 
-- **Chronic exercise:** a meta-regression of 80 RCTs found a *small* general effect on cognition, not domain-specific — larger for **coordinative** exercise, increasing with intervention length and session duration, and weaker in women than men at matched doses [17]. The honest read: exercise is a reliable modest enhancer, not a cognitive steroid, and the *type* matters.
+- **Chronic exercise:** a meta-analysis of 80 trials found a *small* general effect on cognition, not a domain-specific one — larger for **coordinative** exercise, increasing with intervention length and session duration, and with a dose–response that differed by sex (exercise looked less effective in female participants; the authors do not treat this as settled) [17]. The honest read: exercise is a reliable modest enhancer, not a cognitive steroid, and the *type* matters.
 - **Acute exercise:** 79 studies, overall g = 0.097 — small but positive during, immediately after, and after a delay; moderated by duration, intensity, fitness, and which cognitive domain is measured [18].
 - **Interpretation:** the case for exercise rests more on its effects on mood, sleep quality, and stress reactivity — the substrate of attention — than on direct boosts to vigilance. Use it as infrastructure, and expect a modest acute boost for tasks requiring speed.
 
 ### 3.3 Light, air, hydration, and stimulants
 
-- **Indoor air quality is underrated.** In a controlled exposure study, cognitive scores were 61% higher under 'Green' building conditions and 101% higher under Green+ (high outdoor-air ventilation) than under conventional office conditions; CO₂ and VOC concentrations were independently associated with performance across all nine functional domains [19]. Whatever the exact magnitude, ventilating a room is a cheaper intervention than almost anything else in this document.
+- **Indoor air quality is underrated.** In a small controlled crossover study (n = 24 office workers, six workdays), cognitive scores were 61% higher under 'Green' building conditions and 101% higher under Green+ (high outdoor-air ventilation) than under conventional office conditions; CO₂ and VOC concentrations were independently associated with performance across all nine functional domains [19]. The design is strong but the sample is small and the relative differences are implausibly large as a general estimate; treat the direction as the finding, not the percentage.
 - **Mild dehydration degrades vigilance.** ~1.6% body-mass loss increased errors on visual vigilance and slowed visual working-memory response latency [20].
-- **Caffeine works, and dose matters.** A 2025 meta-analysis of 31 trials found improvements in attention accuracy (g = 0.27) and reaction time (g = 0.28); effects were better at ≥200 mg, with a non-linear (quadratic) accuracy dose–response [21]. Combined with L-theanine, caffeine improves speed and accuracy on demanding attention tasks while attenuating some subjective jitteriness [22]. The strategic point is not 'drink coffee' but 'use caffeine as a scheduled tool matched to your vigilance-demanding blocks, and protect the sleep that pays for it.'
+- **Caffeine works, and dose matters.** A 2025 meta-analysis of 31 trials found improvements in attention accuracy (g = 0.27) and reaction time (g = 0.28); effects were better at ≥200 mg, with a non-linear (quadratic) accuracy dose–response [21]. In a single trial, caffeine combined with L-theanine produced faster and more accurate performance on demanding attention tasks than placebo [22]; one trial is a hint, not a protocol. The strategic point is not 'drink coffee' but 'use caffeine as a scheduled tool matched to your vigilance-demanding blocks, and protect the sleep that pays for it.'
 
-**Virtue link.** This is where **temperance** *[sōphrosynē*, *temperantia*] stops being a moral abstraction. Temperance is not austerity; it is the *right proportion* in bodily pleasures — the classical virtue governing food, drink, sleep, and sexual pleasure. Aristotle's doctrine of the mean treats it as the disposition that hits the appropriate amount, and the appropriate amount is empirically load-bearing: sleep is the difference between a mind that can hold a target and one that cannot [23]. The Stoics add the diagnostic: vice is usually a failure of *prosoche* — sustained, vigilant attention to one's own judgements and impulses — and that failure is easiest when the body is disordered.
+**Virtue link.** This is where **temperance** *[sōphrosynē*, *temperantia*] stops being a moral abstraction. Temperance is not austerity; it is the *right proportion* in bodily pleasure — the classical virtue governing food, drink, and sex, and by extension the whole regimen of bodily goods, sleep included. Aristotle's doctrine of the mean treats it as the disposition that hits the appropriate amount, and the appropriate amount is empirically load-bearing: sleep is the difference between a mind that can hold a target and one that cannot [23]. The Stoics add the diagnostic: vice is usually a failure of *prosoche* — sustained, vigilant attention to one's own judgements and impulses — and that failure is easiest when the body is disordered.
 
 **Practical application.**
 
@@ -118,7 +120,7 @@ Before any strategy: the hardware sets the ceiling.
 
 The single most replicated finding in applied attention research is that interruption is costly in ways people do not perceive.
 
-- **Interrupted work is completed faster but at a physiological price.** In a field study of information workers, people completed interrupted tasks *faster* (compensating) but with measurably higher stress, frustration, time pressure, and effort [24]. Self-report says 'it was fine'; the physiology says otherwise.
+- **Interrupted work is completed faster but at a psychological price.** In a field study of information workers, people completed interrupted tasks *faster* (compensating) but with measurably higher stress, frustration, time pressure, and effort [24]. The speed-up is real; so is the cost, and the two hide each other.
 - **Attention residue.** Switching away from a task leaves a residue of the previous task active in mind, degrading performance on the next one — worst when the switch is imposed before a natural stopping point and when the first task is unresolved [25].
 - **It is fixable.** A meta-analysis of 33 laboratory experiments (49 interventions) found interventions that prepare for or manage interruption raised primary-task accuracy (SMD = 1.03) and cut resumption lag (SMD = −0.51), though interrupting-task accuracy did not differ [26].
 
@@ -150,12 +152,12 @@ If Section 2 is right, this is the highest-leverage section in the document.
 
 **The theory.** The process model's central argument is that situational strategies 'nip a tempting impulse in the bud,' and that we systematically under-appreciate them precisely because they are effective — they eliminate the experience of struggle, so they don't *feel* like self-control [8].
 
-**The evidence for the device, specifically.**
+**The evidence, and what follows from it.**
 
 - **The 'brain drain' hypothesis is weaker than its reputation.** A meta-analysis of 56 studies (n = 7,093) across six cognitive functions found only **one** significant pooled effect: working memory capacity was impaired by the mere presence of a smartphone. Sustained attention and response inhibition were null. Methodological heterogeneity and poor power limit what the literature can conclude [31]. Independent attempts also failed to reproduce the headline effect in short-term and prospective memory tasks [32].
 - **Design implication, stated as judgment rather than finding.** The effects that do appear are consistent with a valuation story — the phone draws attention because something on it is assigned importance, not because of the glass rectangle. The corresponding intervention is therefore *removing the claim on your valuation* (notifications off, nothing urgent pending, a defined time it will be checked) rather than merely relocating the object. This is reasoning from mechanism, not a replicated result, and should be held that lightly.
-- **Digital self-control tools have a real but modest meta-analytic effect** on reducing unwanted technology use, and the design literature is explicit that these tools are under-studied relative to their promise [33].
-- **The business model is the root cause.** Vallor's argument in *Technology and the Virtues* is that attentional capture is not a side-effect of these technologies but their revenue model, which is why individual-level fixes are necessary and insufficient [34].
+- **Digital self-control tools are promising but under-evaluated.** A systematic review and meta-analysis estimates an overall effect on reducing unwanted technology use, but its central conclusion is that the evidence base is young, designs are heterogeneous, and long-term standardized evaluation is largely missing [33].
+- **The business model is part of the causal story.** Vallor's argument in *Technology and the Virtues* is that attentional capture is not an accidental side-effect of these technologies but is bound up with the revenue model that sustains them — which is why individual-level fixes are necessary and insufficient [34].
 
 **Practical application — a friction ladder, cheapest first:**
 
@@ -172,7 +174,7 @@ If Section 2 is right, this is the highest-leverage section in the document.
 
 ## 7. Restore, don't just resist: the recovery side of attention
 
-Directed attention is depletable *within a day* even if the ego-depletion model is not right about the long-term fuel tank. Restoration is a real phenomenon with a real literature.
+Performance degrades across a demanding day, and recovery is a real phenomenon with a real literature — whatever the fate of the long-term fuel-tank model.
 
 ### 7.1 Nature and attention restoration
 
@@ -276,8 +278,8 @@ Attention follows value. If a task is genuinely worth something to you, the conf
 **Practical application.**
 
 - Before a block, write one sentence on *why this matters to something you actually value*. Vague purpose ('be productive') does nothing; a specific stake ('this paragraph is what lets the reader trust the rest') does.
-- Calibrate difficulty deliberately: if you can start without any resistance, it is too easy and will be boring within 10 minutes; if the resistance is dread, decompose until the first action is trivial. Aim for the band where you must concentrate but are not overwhelmed.
-- Remove imposed-framing: reframe 'I have to' as 'I am choosing this because…' only where that's honest.
+- Calibrate difficulty deliberately: if you can start without any resistance, it is often too easy and will lose you within ten minutes; if the resistance is dread, decompose until the first action is trivial. Aim for the band where you must concentrate but are not overwhelmed.
+- Reframe imposed framing: change 'I have to' to 'I am choosing this because…' only where that is honest.
 
 **Virtue link.** **Prudence** again, but at the level of *telos*: *phronesis* is the virtue that orders means to an end that is genuinely good, and if the end is counterfeit the whole structure is counterfeit. This is the strongest critique virtue ethics levels at the productivity literature: optimising attention toward a worthless end is not a virtue, it is a very efficient vice.
 
@@ -285,7 +287,7 @@ Attention follows value. If a task is genuinely worth something to you, the conf
 
 ## 12. Attention as an ethical relation
 
-This is the section that the behavioural literature cannot supply and does not contradict.
+This is the part the behavioural literature cannot supply — and need not contradict.
 
 ### 12.1 The Weil–Murdoch tradition: attention as love and justice
 
@@ -293,7 +295,7 @@ Simone Weil's essay on attention — 'Reflections on the Right Use of School Stu
 
 > 'Attention consists of suspending our thought, leaving it detached, empty and ready to be penetrated by the object… Above all our thought should be empty, waiting, not seeking anything, but ready to receive in its naked truth the object which is to penetrate it.' [42]
 
-And the corollary that has become its most quoted line: 'Attention is the rarest and purest form of generosity' — written in a letter to Joë Bousquet in April 1942, not in a published work; cite it as such.
+And the corollary that has become its most quoted line: 'Attention is the rarest and purest form of generosity' — written in a letter to Joë Bousquet on 13 April 1942, not in a published work, and therefore cited to the letters rather than to *Waiting for God* [66].
 
 Iris Murdoch systematised this into moral philosophy. Attention is the medium of the moral life because morality is largely a matter of *seeing the other accurately*: 'The love which brings the right answer is an exercise of justice and realism and really looking' — and the enemy of that looking is the self's tendency to return 'surreptitiously… with consolations of self-pity, resentment, fantasy and despair' [52]. On this account, distraction is not a productivity failure; it is a failure of justice, because it substitutes a comfortable construction for the reality of another person.
 
@@ -309,11 +311,11 @@ His warning about lapsed attention is the sharpest statement of the habit mechan
 
 > 'When you relax your attention for a little while, do not imagine that whenever you choose you will recover it, but bear this in mind, that because of the mistake which you have made to-day, your condition must necessarily be worse as regards everything else. For, to begin with — and this is the worst of all — a habit of not paying attention is developed; and after that a habit of deferring attention…' [55]
 
-That is Section 9 stated in the first century: attention is not a resource you possess but a disposition you either build or corrode.
+That is Section 9 stated in antiquity: attention is not a resource you possess but a disposition you either build or corrode.
 
-### 12.3 The Confucian discipline: *jing* (reverential composure) and the rectified mind
+### 12.3 The Confucian discipline: the rectified mind and the trained heart-mind
 
-The *Daxue* (Great Learning) makes the ordering of attention the root of the whole ethical and political order: 'When the mind is not present, we look and do not see; we hear and do not understand; we eat and do not know the taste of what we eat' [60]. Xunzi supplies the operational account of the trained mind: *xu* (emptiness — not letting what is already stored distort what arrives), *yi* (unity — concentrating on one thing rather than two), and *jing* (tranquility — not letting dreams and fantasies disturb the understanding), three 'nurturable faculties' that everyone has but no one employs equally [56][61]. The Confucian contribution is the claim that attention is *cultivated within relationships and ritual*, not privately — which is why practice embedded in a shared routine outperforms solitary willpower.
+The *Daxue* (Great Learning) makes the ordering of attention the root of the whole ethical and political order: 'When the mind is not present, we look and do not see; we hear and do not understand; we eat and do not know the taste of what we eat' [60]. Xunzi supplies the operational account of the trained mind: *xu* (emptiness — not letting what is already stored distort what arrives), *yi* (unity — concentrating on one thing rather than two), and *jing* 静 (tranquility — not letting dreams and fantasies disturb the understanding), three 'nurturable faculties' that everyone has but no one employs equally [56][61]. The Confucian contribution is the claim that attention is *cultivated within relationships and ritual*, not privately — a standing corrective to the individualist framing of most productivity advice.
 
 ### 12.4 What this changes about 'improving focus'
 
@@ -390,24 +392,24 @@ Ten principles are useless as a list. Here is the sequence I would actually run,
 | Ego depletion (resource model) | [6] RRR, 23 labs, N = 2,141 | d = 0.04 [−0.07, 0.15] | Not supported; do not build on it |
 | Trait self-control → outcomes | [10] 102 studies, N = 32,648 | small-to-medium; stronger for automatic behaviour | Self-report scales; correlational |
 | Self-control works via habits | [9] 6 studies, N = 2,274 | mediation | Mostly self-report; some objective outcomes |
-| Implementation intentions | [43] 94 studies | d = 0.65; 0.77 for derailment | Lab-heavy; effect decays without cue maintenance |
+| Implementation intentions | [43] 94 studies | d = 0.65; 0.77 for derailment | Heterogeneous settings; cue must remain available |
 | Temptation bundling | [44] field experiment | +51% gym visits | Decays over weeks |
 | Habit formation time | [45] [46] | median 59–66 d; range 4–335 d | Very high variance; small meta (k = 20) |
 | Sleep restriction → cognition | [12] 61 studies | g = −0.383; sustained attention −0.409 | Heterogeneity by task and time awake |
 | One night sleep restriction | [13] 44 studies | attention lapses SMD 0.489 | No WM/inhibition effect |
-| Chronic exercise → cognition | [17] 80 RCTs | small, general; coordinative best | Sex differences; dose–response unclear |
+| Chronic exercise → cognition | [17] 80 trials | small, general; coordinative best | Sex differences; dose–response unclear |
 | Acute exercise | [18] 79 studies | g = 0.097 | Truly small |
-| Caffeine | [21] 31 trials | accuracy g = 0.27; RT g = 0.28 | Dependence/tolerance not modelled well |
+| Caffeine | [21] 31 trials | accuracy g = 0.27; RT g = 0.28 | Acute trials; tolerance/dependence not addressed |
 | Nature → attention restoration | [36] 80 studies, 273 outcomes | small; reliable for WM + attentional control | Inconsistent moderation by duration |
 | Micro-breaks | [39] 22 samples, N = 2,335 | vigour d = 0.36; performance d = 0.16 (ns) | Performance effect only for low-demand tasks |
 | Interruption interventions | [26] 33 experiments | primary-task accuracy SMD 1.03; resumption lag −0.51 | Laboratory studies |
 | Media multitasking | [29] 118 assessments | small | Heterogeneous; causal story unresolved |
 | Smartphone 'brain drain' | [31] 56 studies, n = 7,093 | one significant effect (WM) only | Poor power, heterogeneous methods |
 | Mindfulness-based programs → cognition | [48] 56 RCTs, n = 2,931 | g = 0.15; EF 0.15; WM 0.23 | Only vs. inactive controls |
-| Closed-loop attention training | [2] RCT | sustained attention + WM gains | Industry-linked app; single lab |
+| Closed-loop attention training | [2] RCT | sustained attention + WM gains | Single lab; not independently replicated |
 | Working-memory / brain training | [49] [50] | near transfer only | No convincing far transfer |
 | Action video games | [51] meta-analysis | g = 0.55 cross-sectional; 0.34 intervention | ~30% publication-bias inflation |
-| Digital self-control tools | [33] meta-analysis | modest reduction in unwanted use | Under-studied designs |
+| Digital self-control tools | [33] meta-analysis | reduction estimated | Evidence base young; heterogeneous designs |
 | Adolescent tech use & well-being | [59] n = 355,358 | ≤0.4% of variance | Specification-curve analysis |
 
 ---
@@ -456,7 +458,7 @@ Ten principles are useless as a list. Here is the sequence I would actually run,
 20. Ganio, M. S., Armstrong, L. E., Casa, D. J., et al. (2011). Mild dehydration impairs cognitive performance and mood of men. *British Journal of Nutrition, 106*(10), 1535–1543. doi:10.1017/S0007114511002005
 21. Kløve, M., & Petersen, S. (2025). Caffeine and attention: a meta-analysis of 31 trials. *Psychopharmacology.* doi:10.1007/s00213-025-06775-1
 22. Owen, G. N., Parnell, H., De Bruin, E. A., & Rycroft, J. A. (2008). The combined effects of L-theanine and caffeine on cognitive performance and mood. *Nutritional Neuroscience, 11*(4), 193–198. doi:10.1179/147683008X301513
-23. Aristotle. *Nicomachean Ethics* II.1 (1105b25–6), III.10–12, VI, VII. (Ross/Urmson trans.)
+23. Aristotle. *Nicomachean Ethics* II.1 (1105b25–6), III.10–12, VI, VII. (Ross/Urmson trans.) https://classics.mit.edu/Aristotle/nicomachaen.html
 24. Mark, G., Gudith, D., & Klocke, U. (2008). The cost of interrupted work: more speed and stress. *CHI '08.* doi:10.1145/1357054.1357072
 25. Leroy, S. (2009). Why is it so hard to do my work? The challenge of attention residue when switching between work tasks. *Organizational Behavior and Human Decision Processes, 109*(2), 168–181. doi:10.1016/j.obhdp.2009.04.002
 26. Guo, J., Chen, T., Xie, Z., & Or, C. K. (2021). Effects of interventions to reduce the negative consequences of interruptions on task performance. *Applied Ergonomics, 97*, 103506. doi:10.1016/j.apergo.2021.103506
@@ -475,7 +477,7 @@ Ten principles are useless as a list. Here is the sequence I would actually run,
 39. Albulescu, P., Macsinga, I., Rusu, A., et al. (2022). 'Give me a break!' A systematic review and meta-analysis on the efficacy of micro-breaks for increasing well-being and performance. *PLOS ONE, 17*(9), e0272460. doi:10.1371/journal.pone.0272460
 40. Biwer, F., Wiradhany, W., oude Egbrink, M. G. A., & de Bruin, A. B. H. (2023). Understanding effort regulation: comparing 'Pomodoro' breaks and self-regulated breaks. *British Journal of Educational Psychology.* doi:10.1111/bjep.12593
 41. Rudd, M., Vohs, K. D., & Aaker, J. (2012). Awe expands people's perception of time, alters decision making, and enhances well-being. *Psychological Science, 23*(10), 1130–1136. doi:10.1177/0956797612438731
-42. Weil, S. (1951/1977). Reflections on the right use of school studies with a view to the love of God. In *Waiting for God* (E. Craufurd, trans.). Putnam/Fontana.
+42. Weil, S. (1951/1977). Reflections on the right use of school studies with a view to the love of God. In *Waiting for God* (E. Craufurd, trans.). Putnam/Fontana. https://archive.org/details/waitingforgod00weil
 43. Gollwitzer, P. M., & Sheeran, P. (2006). Implementation intentions and goal achievement: a meta-analysis of effects and processes. *Advances in Experimental Social Psychology, 38*, 69–119. doi:10.1016/S0065-2601(06)38002-1
 44. Milkman, K. L., Minson, J. A., & Volpp, K. G. M. (2014). Holding the Hunger Games hostage at the gym: an evaluation of temptation bundling. *Management Science, 60*(2), 283–299. doi:10.1287/mnsc.2013.1784
 45. Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: modelling habit formation in the real world. *European Journal of Social Psychology, 40*(6), 998–1009. doi:10.1002/ejsp.674
@@ -485,20 +487,21 @@ Ten principles are useless as a list. Here is the sequence I would actually run,
 49. Melby-Lervåg, M., & Hulme, C. (2013). Is working memory training effective? A meta-analytic review. *Developmental Psychology, 49*(2), 270–291. doi:10.1037/a0028228
 50. Simons, D. J., Boot, W. R., Charness, N., et al. (2016). Do 'brain-training' programs work? *Psychological Science in the Public Interest, 17*(3), 103–186. doi:10.1177/1529100616661983
 51. Bediou, B., Adams, D. M., Mayer, R. E., et al. (2018). Meta-analysis of action video game impact on perceptual, attentional, and cognitive skills. *Psychological Bulletin, 144*(1), 77–110. doi:10.1037/bul0000130
-52. Murdoch, I. (1970). *The Sovereignty of Good.* Routledge & Kegan Paul.
+52. Murdoch, I. (1970). *The Sovereignty of Good.* Routledge & Kegan Paul. ISBN 9780415254885.
 53. Fong, C. J., Zaleski, D. J., & Leach, J. K. (2015). The challenge–skill balance and antecedents of flow: a meta-analytic investigation. *Journal of Positive Psychology, 10*(5), 425–446. doi:10.1080/17439760.2014.967799
 54. Caprioglio Panizza, S. (2022). *The Ethics of Attention: Engaging the Real with Iris Murdoch and Simone Weil.* Routledge. ISBN 9780367756932.
-55. Epictetus. *Discourses* 4.12 ('Of attention'); *Enchiridion* 1. (Oldfather trans., Loeb).
-56. Xunzi. 'Resolving Blindness' (*Jie Bi*) and 'Undoing Fixation' (*Xie Shu*): *xu*, *yi*, *jing*. (Knoblock trans.)
+55. Epictetus. *Discourses* 4.12 ('Of attention'); *Enchiridion* 1. (Oldfather trans., Loeb). https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0236:text=disc:book=4:chapter=12
+56. Xunzi. 'Resolving Blindness' (*Jie Bi*), ch. 21, esp. 21.5d: *xu*, *yi*, *jing*. (Knoblock trans.) ISBN 9780231076289.
 57. Williams, J. (2018). *Stand Out of Our Light: Freedom and Resistance in the Attention Economy.* Cambridge University Press. doi:10.1017/9781108453004
-58. Crawford, M. B. (2015). *The World Beyond Your Head: On Becoming an Individual in an Age of Distraction.* Farrar, Straus and Giroux.
+58. Crawford, M. B. (2015). *The World Beyond Your Head: On Becoming an Individual in an Age of Distraction.* Farrar, Straus and Giroux. ISBN 9780374535919.
 59. Orben, A., & Przybylski, A. K. (2019). The association between adolescent well-being and digital technology use. *Nature Human Behaviour, 3*, 173–182. doi:10.1038/s41562-018-0506-1
-60. *Daxue* (The Great Learning), commentary on 'rectifying the mind'. (Legge trans., ctext.org).
+60. *Daxue* (The Great Learning), commentary on 'rectifying the mind'. (Legge trans.) https://ctext.org/liji/da-xue
 61. Wong, D. (2018). Xunzi. *Stanford Encyclopedia of Philosophy.* https://plato.stanford.edu/entries/xunzi/
 62. Hagger, M. S., Wood, C., Stiff, C., & Chatzisarantis, N. L. D. (2010). Ego depletion and the strength model of self-control: a meta-analysis. *Psychological Bulletin, 136*(4), 495–525. doi:10.1037/a0019486
 63. Deci, E. L., & Ryan, R. M. (2000). The 'what' and 'why' of goal pursuits: human needs and the self-determination of behavior. *Psychological Inquiry, 11*(4), 227–268. doi:10.1207/S15327965PLI1104_01
 64. Knowles, M. M., Foden, P., El-Deredy, W., & Wells, A. (2016). A systematic review of efficacy of the Attention Training Technique in clinical and nonclinical samples. *Journal of Clinical Psychology, 72*(10), 999–1025. doi:10.1002/jclp.22312
 65. Harris, D. J., Allen, K. L., Vine, S. J., & Wilson, M. R. (2021). A systematic review and meta-analysis of the relationship between flow states and performance. *International Review of Sport and Exercise Psychology.* doi:10.1080/1750984X.2021.1929402
+66. Weil, S. (1942/1965). Letter to Joë Bousquet, 13 April 1942. In *Seventy Letters* (R. Rees, trans.). Oxford University Press.
 
 ---
 

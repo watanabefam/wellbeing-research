@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: The Architecture of Attention
+message: >-
+  A research synthesis on improving sustained attention across cognitive
+  psychology, behavioural science, neuroscience, and virtue ethics.
+type: report
+authors:
+  - name: watanabefam
+version: 1.0.0
+license: CC-BY-4.0
+repository-code: https://github.com/watanabefam/attention-and-virtue
+keywords:
+  - attention
+  - focus
+  - self-control
+  - virtue ethics
+  - cognitive psychology
+  - neuroscience
+abstract: >-
+  An evidence-weighted synthesis of what cognitive psychology, behavioural
+  science, neuroscience, and virtue ethics converge on about sustained
+  attention: eight core principles, an implementation protocol, an evidence
+  table, and a numbered source ledger with 66 verified references.
