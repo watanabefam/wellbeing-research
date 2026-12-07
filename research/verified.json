@@ -1,0 +1,539 @@
+{
+  "found": [
+    {
+      "doi": "10.1111/j.0022-3506.2004.00263.x",
+      "title": "High Self‐Control Predicts Good Adjustment, Less Pathology, Better Grades, and Interpersonal Success",
+      "year": 2004,
+      "venue": "Journal of Personality",
+      "cites": 8917,
+      "authors": "June Price Tangney; Roy Frederick Baumeister; Angie Luzio Boone"
+    },
+    {
+      "doi": "10.1016/s0065-2601(06)38002-1",
+      "title": "Implementation Intentions and Goal Achievement: A Meta‐analysis of Effects and Processes",
+      "year": 2006,
+      "venue": "Advances in experimental social psychology",
+      "cites": 3967,
+      "authors": "Peter M. Gollwitzer; Paschal Sheeran"
+    },
+    {
+      "doi": "10.1126/science.1192439",
+      "title": "A Wandering Mind Is an Unhappy Mind",
+      "year": 2010,
+      "venue": "Science",
+      "cites": 3333,
+      "authors": "Matthew A. Killingsworth; Daniel T. Gilbert"
+    },
+    {
+      "doi": "10.1002/ejsp.674",
+      "title": "How are habits formed: Modelling habit formation in the real world",
+      "year": 2009,
+      "venue": "European Journal of Social Psychology",
+      "cites": 2957,
+      "authors": "Phillippa J. Lally; Cornelia H.M. van Jaarsveld; Henry W.W. Potts; Jane Wardle"
+    },
+    {
+      "doi": "10.1126/sciadv.aax0903",
+      "title": "Nature and mental health: An ecosystem service perspective",
+      "year": 2019,
+      "venue": "Science Advances",
+      "cites": 2542,
+      "authors": "Gregory N. Bratman; Christopher B. Anderson; Marc G. Berman; B.J. Cochran"
+    },
+    {
+      "doi": "10.1146/annurev-psych-010814-015331",
+      "title": "The Science of Mind Wandering: Empirically Navigating the Stream of Consciousness",
+      "year": 2014,
+      "venue": "Annual Review of Psychology",
+      "cites": 2144,
+      "authors": "Jonathan Smallwood; Jonathan W. Schooler"
+    },
+    {
+      "doi": "10.1177/1745691617709589",
+      "title": "Mind the Hype: A Critical Evaluation and Prescriptive Agenda for Research on Mindfulness and Meditation",
+      "year": 2017,
+      "venue": "Perspectives on Psychological Science",
+      "cites": 1951,
+      "authors": "Nicholas T. Van Dam; Marieke K. van Vugt; David R. Vago; Laura Schmalzl"
+    },
+    {
+      "doi": "10.1146/annurev-psych-122414-033417",
+      "title": "Psychology of Habit",
+      "year": 2015,
+      "venue": "Annual Review of Psychology",
+      "cites": 1937,
+      "authors": "Wendy Wood; Dennis Rünger"
+    },
+    {
+      "doi": "10.1016/j.concog.2010.03.014",
+      "title": "Mindfulness meditation improves cognition: Evidence of brief mental training",
+      "year": 2010,
+      "venue": "Consciousness and Cognition",
+      "cites": 1921,
+      "authors": "Fadel Z. Zeidan; Susan K. Johnson; Bruce J. Diamond; Zhanna David"
+    },
+    {
+      "doi": "10.1037/0096-3445.130.2.169",
+      "title": "A controlled-attention view of working-memory capacity.",
+      "year": 2001,
+      "venue": "Journal of Experimental Psychology General",
+      "cites": 1751,
+      "authors": "Michael J. Kane; M. Kathryn Bleckley; Andrew R. A. Conway; Randall W Engle"
+    },
+    {
+      "doi": "10.1038/nrn.2016.113",
+      "title": "Mind-wandering as spontaneous thought: a dynamic framework",
+      "year": 2016,
+      "venue": "Nature reviews. Neuroscience",
+      "cites": 1631,
+      "authors": "Kalina Christoff; Zachary C. Irving; Kieran C. R. Fox; R. Nathan Spreng"
+    },
+    {
+      "doi": "10.1038/s41598-019-44097-3",
+      "title": "Spending at least 120 minutes a week in nature is associated with good health and wellbeing",
+      "year": 2019,
+      "venue": "Scientific Reports",
+      "cites": 1596,
+      "authors": "Mathew P. White; Ian Alcock; James Grellier; Benedict W. Wheeler"
+    },
+    {
+      "doi": "10.1177/0956797612459659",
+      "title": "Mindfulness Training Improves Working Memory Capacity and GRE Performance While Reducing Mind Wandering",
+      "year": 2013,
+      "venue": "Psychological Science",
+      "cites": 1443,
+      "authors": "Michael D. Mrazek; Michael S. Franklin; Dawa T. Phillips; Benjamin Baird"
+    },
+    {
+      "doi": "10.1086/691462",
+      "title": "Brain Drain: The Mere Presence of One’s Own Smartphone Reduces Available Cognitive Capacity",
+      "year": 2017,
+      "venue": "Journal of the Association for Consumer Research",
+      "cites": 1322,
+      "authors": "Adrian F. Ward; Kristen E. Duke; Ayelet Gneezy; Maarten W. Bos"
+    },
+    {
+      "doi": "10.1177/1745691616652873",
+      "title": "A Multilab Preregistered Replication of the Ego-Depletion Effect",
+      "year": 2016,
+      "venue": "Perspectives on Psychological Science",
+      "cites": 1307,
+      "authors": "Martin S. Hagger; Nikos L. D. Chatzisarantis; Hanna Alberts; Calvin Octavianus Anggono"
+    },
+    {
+      "doi": "10.1080/10937404.2016.1196155",
+      "title": "Attention Restoration Theory: A systematic review of the attention restoration potential of exposure to natural environments",
+      "year": 2016,
+      "venue": "Journal of Toxicology and Environmental Health Part B",
+      "cites": 1305,
+      "authors": "Heather R. Ohly; Mathew P. White; Benedict W. Wheeler; Alison C. Bethel"
+    },
+    {
+      "doi": "10.1037/a0026545",
+      "title": "Everyday temptations: An experience sampling study of desire, conflict, and self-control.",
+      "year": 2012,
+      "venue": "Journal of Personality and Social Psychology",
+      "cites": 1187,
+      "authors": "Wilhelm Hofmann; Roy Frederick Baumeister; Georg Förster; Kathleen D. Vohs"
+    },
+    {
+      "doi": "10.1016/j.obhdp.2009.04.002",
+      "title": "Why is it so hard to do my work? The challenge of attention residue when switching between work tasks",
+      "year": 2009,
+      "venue": "Organizational Behavior and Human Decision Processes",
+      "cites": 551,
+      "authors": "Sophie Leroy"
+    },
+    {
+      "doi": "10.1111/j.1467-9280.2008.02064.x",
+      "title": "Adaptive Memory: The Comparative Value of Survival Processing",
+      "year": 2008,
+      "venue": "Psychological Science",
+      "cites": 392,
+      "authors": "James S. Nairne; Josefa N. S. Pandeirada; Sarah R. Thompson"
+    },
+    {
+      "doi": "10.3758/pbr.17.4.479",
+      "title": "Supertaskers: Profiles in extraordinary multitasking ability",
+      "year": 2010,
+      "venue": "Psychonomic Bulletin & Review",
+      "cites": 308,
+      "authors": "Jason M. Watson; David L. Strayer"
+    },
+    {
+      "doi": "10.1111/j.0956-7976.2005.01525.x",
+      "title": "Ambiguous Pronoun Resolution: Contrasting the First-Mention and Subject-Preference Accounts",
+      "year": 2005,
+      "venue": "Psychological Science",
+      "cites": 292,
+      "authors": "Juhani Järvikivi; Roger P. G. van Gompel; Jukka Hyönä; Raymond Bertram"
+    },
+    {
+      "doi": "10.1177/0956797610385953",
+      "title": "When in Doubt, Shout! Paradoxical Influences of Doubt on Proselytizing",
+      "year": 2010,
+      "venue": "Psychological Science",
+      "cites": 81,
+      "authors": "David Gal; Derek D. Rucker"
+    },
+    {
+      "doi": "10.1177/1745691615621277",
+      "title": "It’s Not So Easy to Make Resilience Go Away: Commentary on Infurna and Luthar (2016)",
+      "year": 2016,
+      "venue": "Perspectives on Psychological Science",
+      "cites": 21,
+      "authors": "Isaac R. Galatzer‐Levy; George A. Bonanno"
+    },
+    {
+      "doi": "10.1207/s15327965pli1104_01",
+      "title": "The \"What\" and \"Why\" of Goal Pursuits: Human Needs and the Self-Determination of Behavior",
+      "year": 2000,
+      "venue": "Psychological Inquiry",
+      "cites": 57228,
+      "authors": "Edward L. Deci; Richard M. Ryan"
+    },
+    {
+      "doi": "10.1146/annurev-psych-120710-100452",
+      "title": "Sources of Method Bias in Social Science Research and Recommendations on How to Control It",
+      "year": 2011,
+      "venue": "Annual Review of Psychology",
+      "cites": 19309,
+      "authors": "Philip M. Podsakoff; Scott B. MacKenzie; Nathan Philip Podsakoff"
+    },
+    {
+      "doi": "10.1038/nrn755",
+      "title": "Control of goal-directed and stimulus-driven attention in the brain",
+      "year": 2002,
+      "venue": "Nature reviews. Neuroscience",
+      "cites": 15038,
+      "authors": "Maurizio Corbetta; Gordon L. Shulman"
+    },
+    {
+      "doi": "10.1038/nrn2298",
+      "title": "Be smart, exercise your heart: exercise effects on brain and cognition",
+      "year": 2007,
+      "venue": "Nature reviews. Neuroscience",
+      "cites": 4962,
+      "authors": "Charles H. Hillman; Kirk I. Erickson; Arthur F. Kramer"
+    },
+    {
+      "doi": "10.1093/sleep/26.2.117",
+      "title": "The Cumulative Cost of Additional Wakefulness: Dose-Response Effects on Neurobehavioral Functions and Sleep Physiology From Chronic Sleep Restriction and Total Sleep Deprivation",
+      "year": 2003,
+      "venue": "SLEEP",
+      "cites": 3769,
+      "authors": "Hans P. A. Van Dongen; Greg Maislin; Janet M. Mullington; David F. Dinges"
+    },
+    {
+      "doi": "10.1001/jamainternmed.2013.13018",
+      "title": "Meditation Programs for Psychological Stress and Well-being: A Systematic Review and Meta-analysis",
+      "year": 2014,
+      "venue": "JAMA Internal Medicine",
+      "cites": 3243,
+      "authors": "Madhav Goyal; Sonal Singh; Erica Maria Smit Sibinga; Neda F Gould"
+    },
+    {
+      "doi": "10.1016/j.neuron.2013.07.007",
+      "title": "The Expected Value of Control: An Integrative Theory of Anterior Cingulate Cortex Function",
+      "year": 2013,
+      "venue": "Neuron",
+      "cites": 2758,
+      "authors": "Amitai Shenhav; Matthew Botvinick; Jonathan D. Cohen"
+    },
+    {
+      "doi": "10.1016/j.brainres.2012.02.068",
+      "title": "The effects of acute exercise on cognitive performance: A meta-analysis",
+      "year": 2012,
+      "venue": "Brain Research",
+      "cites": 2397,
+      "authors": "Yu‐Kai Chang; Jeffrey D. Labban; Jennifer I. Gapin; Jennifer L. Etnier"
+    },
+    {
+      "doi": "10.1037/a0028228",
+      "title": "Is working memory training effective? A meta-analytic review.",
+      "year": 2013,
+      "venue": "Developmental Psychology",
+      "cites": 2322,
+      "authors": "Monica Melby‐Lervåg; Charles Hulme"
+    },
+    {
+      "doi": "10.1038/s41562-018-0506-1",
+      "title": "The association between adolescent well-being and digital technology use",
+      "year": 2019,
+      "venue": "Nature Human Behaviour",
+      "cites": 2283,
+      "authors": "Amy C. Orben; Andrew K Przybylski"
+    },
+    {
+      "doi": "10.1037/a0018883",
+      "title": "A meta-analysis of the impact of short-term sleep deprivation on cognitive variables.",
+      "year": 2010,
+      "venue": "Psychological Bulletin",
+      "cites": 1794,
+      "authors": "Julian Lim; David F. Dinges"
+    },
+    {
+      "doi": "10.1017/s0140525x12003196",
+      "title": "An opportunity cost model of subjective effort and task performance",
+      "year": 2013,
+      "venue": "Behavioral and Brain Sciences",
+      "cites": 1675,
+      "authors": "Robert Kurzban; Angela Lee Duckworth; Joseph W. Kable; Justus Myers"
+    },
+    {
+      "doi": "10.1177/1529100616661983",
+      "title": "Do “Brain-Training” Programs Work?",
+      "year": 2016,
+      "venue": "Psychological Science in the Public Interest",
+      "cites": 1452,
+      "authors": "Daniel J. Simons; Walter R. Boot; Neil H. Charness; Susan Elizabeth Gathercole"
+    },
+    {
+      "doi": "10.1002/wps.20617",
+      "title": "The “online brain”: how the Internet may be changing our cognition",
+      "year": 2019,
+      "venue": "World Psychiatry",
+      "cites": 1102,
+      "authors": "Joseph Firth; John Blake Torous; Brendon Stubbs; Josh A. Firth"
+    },
+    {
+      "doi": "10.1007/s00213-008-1173-0",
+      "title": "The role of impulsive behavior in drug abuse",
+      "year": 2008,
+      "venue": "Psychopharmacology",
+      "cites": 962,
+      "authors": "Jennifer L. Perry; Marilyn E. Carroll"
+    },
+    {
+      "doi": "10.1126/science.1250830",
+      "title": "Just think: The challenges of the disengaged mind",
+      "year": 2014,
+      "venue": "Science",
+      "cites": 689,
+      "authors": "Timothy D. Wilson; David Andrew Reinhard; Erin Corwin Westgate; Daniel T. Gilbert"
+    },
+    {
+      "doi": "10.3233/jad-2010-091315",
+      "title": "Is Caffeine a Cognitive Enhancer?",
+      "year": 2010,
+      "venue": "Journal of Alzheimer s Disease",
+      "cites": 554,
+      "authors": "Astrid Nehlig"
+    },
+    {
+      "doi": "10.1287/mnsc.2013.1784",
+      "title": "Holding the Hunger Games Hostage at the Gym: An Evaluation of Temptation Bundling",
+      "year": 2013,
+      "venue": "Management Science",
+      "cites": 339,
+      "authors": "Katherine L. Milkman; Julia Alexandra Minson; Kevin G. M. Volpp"
+    },
+    {
+      "doi": "10.1080/17439760.2014.967799",
+      "title": "The challenge–skill balance and antecedents of flow: A meta-analytic investigation",
+      "year": 2014,
+      "venue": "The Journal of Positive Psychology",
+      "cites": 249,
+      "authors": "Carlton J. Fong; Diana Janet Zaleski; Jennifer Kay Leach"
+    },
+    {
+      "doi": "10.1037/pspp0000019",
+      "title": "Multiple numeric competencies: When a number is not just a number.",
+      "year": 2015,
+      "venue": "Journal of Personality and Social Psychology",
+      "cites": 172,
+      "authors": "Ellen M. Peters; Pär Bjälkebring"
+    },
+    {
+      "doi": "10.1177/0146167211432766",
+      "title": "More Than a Feeling: Discrete Emotions Mediate the Relationship Between Relative Deprivation and Reactions to Workplace Furloughs",
+      "year": 2012,
+      "venue": "Personality and Social Psychology Bulletin",
+      "cites": 104,
+      "authors": "Danny Osborne; Heather J. Smith; Yuen J. Huo"
+    },
+    {
+      "doi": "10.1016/j.tics.2018.04.005",
+      "title": "Robust, Transient Neural Dynamics during Conscious Perception",
+      "year": 2018,
+      "venue": "Trends in Cognitive Sciences",
+      "cites": 23,
+      "authors": "Biyu Jade He"
+    },
+    {
+      "doi": "10.1037/a0030663",
+      "title": "The impact of facial emotional expressions and sex on interpersonal distancing as evaluated in a computerized stop-distance task.",
+      "year": 2013,
+      "venue": "Canadian Journal of Experimental Psychology/Revue canadienne de psychologie expérimentale",
+      "cites": 19,
+      "authors": "Holly Christine Miller; Anne-Sophie Chabriac; Mikaël Molet"
+    },
+    {
+      "doi": "10.1073/pnas.98.2.676",
+      "title": "A default mode of brain function",
+      "year": 2001,
+      "venue": "Proceedings of the National Academy of Sciences",
+      "cites": 13789,
+      "authors": "Marcus E. Raichle; Ann Mary MacLeod; Abraham Z. Snyder; William J. Powers"
+    },
+    {
+      "doi": "10.1037/0033-295x.100.3.363",
+      "title": "The role of deliberate practice in the acquisition of expert performance.",
+      "year": 1993,
+      "venue": "Psychological Review",
+      "cites": 13209,
+      "authors": "K. Anders Ericsson; Ralf Thomas Krampe; Clemens Tesch‐Römer"
+    },
+    {
+      "doi": "10.1146/annurev.ne.13.030190.000325",
+      "title": "The Attention System Of The Human Brain",
+      "year": 1990,
+      "venue": "Annual Review of Neuroscience",
+      "cites": 10412,
+      "authors": "Michael I. Posner; Steven E. Petersen"
+    },
+    {
+      "doi": "10.1037/0022-3514.92.6.1087",
+      "title": "Grit: Perseverance and passion for long-term goals.",
+      "year": 2007,
+      "venue": "Journal of Personality and Social Psychology",
+      "cites": 9906,
+      "authors": "Angela Lee Duckworth; Christopher Peterson; Michael D. Matthews; Dennis R. Kelly"
+    },
+    {
+      "doi": "10.1038/nrn3916",
+      "title": "The neuroscience of mindfulness meditation",
+      "year": 2015,
+      "venue": "Nature reviews. Neuroscience",
+      "cites": 4035,
+      "authors": "Yi‐Yuan Tang; Britta Karen Hölzel; Michael I. Posner"
+    },
+    {
+      "doi": "10.1016/j.pscychresns.2010.08.006",
+      "title": "Mindfulness practice leads to increases in regional brain gray matter density",
+      "year": 2010,
+      "venue": "Psychiatry Research Neuroimaging",
+      "cites": 2710,
+      "authors": "Britta Karen Hölzel; James Carmody; Mark G Vangel; Christina Congleton"
+    },
+    {
+      "doi": "10.1111/nyas.12360",
+      "title": "The default network and self‐generated thought: component processes, dynamic control, and clinical relevance",
+      "year": 2014,
+      "venue": "Annals of the New York Academy of Sciences",
+      "cites": 2429,
+      "authors": "Jessica R. Andrews‐Hanna; Jonathan Smallwood; R. Nathan Spreng"
+    },
+    {
+      "doi": "10.1073/pnas.1112029108",
+      "title": "Meditation experience is associated with differences in default mode network activity and connectivity",
+      "year": 2011,
+      "venue": "Proceedings of the National Academy of Sciences",
+      "cites": 1773,
+      "authors": "Judson A. Brewer; Patrick D. Worhunsky; Jeremy R. Gray; Yi‐Yuan Tang"
+    },
+    {
+      "doi": "10.1038/nature02199",
+      "title": "Emergence of a molecular Bose–Einstein condensate from a Fermi gas",
+      "year": 2003,
+      "venue": "Nature",
+      "cites": 1708,
+      "authors": "Markus Greiner; Cindy A. Regal; Deborah Jin"
+    },
+    {
+      "doi": "10.1080/1750984x.2012.723728",
+      "title": "Attentional focus and motor learning: a review of 15 years",
+      "year": 2012,
+      "venue": "International Review of Sport and Exercise Psychology",
+      "cites": 1595,
+      "authors": "Gabriele Wulf"
+    },
+    {
+      "doi": "10.1016/j.jrp.2011.02.004",
+      "title": "A meta-analysis of the convergent validity of self-control measures",
+      "year": 2011,
+      "venue": "Journal of Research in Personality",
+      "cites": 1279,
+      "authors": "Angela Lee Duckworth; Margaret L. Kern"
+    },
+    {
+      "doi": "10.1016/j.neubiorev.2014.03.016",
+      "title": "Is meditation associated with altered brain structure? A systematic review and meta-analysis of morphometric neuroimaging in meditation practitioners",
+      "year": 2014,
+      "venue": "Neuroscience & Biobehavioral Reviews",
+      "cites": 1030,
+      "authors": "Kieran C. R. Fox; Savannah Nijeboer; Matthew L. Dixon; James L. Floman"
+    },
+    {
+      "doi": "10.1177/0956797614535810",
+      "title": "Deliberate Practice and Performance in Music, Games, Sports, Education, and Professions: A Meta-Analysis",
+      "year": 2014,
+      "venue": "Psychological Science",
+      "cites": 948,
+      "authors": "Brooke Noel Macnamara; David Zachary Hambrick; Frederick Louis Oswald"
+    },
+    {
+      "doi": "10.1016/j.neubiorev.2016.03.021",
+      "title": "Functional neuroanatomy of meditation: A review and meta-analysis of 78 functional neuroimaging investigations",
+      "year": 2016,
+      "venue": "Neuroscience & Biobehavioral Reviews",
+      "cites": 830,
+      "authors": "Kieran C. R. Fox; Matthew L. Dixon; Savannah Nijeboer; Manesh Girn"
+    },
+    {
+      "doi": "10.1037/xhp0000100",
+      "title": "The attentional cost of receiving a cell phone notification.",
+      "year": 2015,
+      "venue": "Journal of Experimental Psychology Human Perception & Performance",
+      "cites": 535,
+      "authors": "Cary R. Stothart; Ainsley L. Mitchum; Yehnert Courtney"
+    },
+    {
+      "doi": "10.1037/bul0000151",
+      "title": "Transfer of test-enhanced learning: Meta-analytic review and synthesis.",
+      "year": 2018,
+      "venue": "Psychological Bulletin",
+      "cites": 382,
+      "authors": "Steven C. Pan; Timothy Charles Rickard"
+    },
+    {
+      "doi": "10.1016/j.concog.2012.01.008",
+      "title": "Mindfulness meditation counteracts self-control depletion",
+      "year": 2012,
+      "venue": "Consciousness and Cognition",
+      "cites": 352,
+      "authors": "Malte Friese; Claude Messner; Yves Schaffner"
+    },
+    {
+      "doi": "10.1038/s41586-021-04128-4",
+      "title": "Megastudies improve the impact of applied behavioural science",
+      "year": 2021,
+      "venue": "Nature",
+      "cites": 321,
+      "authors": "Katherine L. Milkman; Dena M. Gromet; Hung Ho; Joseph Kay"
+    },
+    {
+      "doi": "10.1177/0956797621989733",
+      "title": "A Multisite Preregistered Paradigmatic Test of the Ego-Depletion Effect",
+      "year": 2021,
+      "venue": "Psychological Science",
+      "cites": 294,
+      "authors": "Kathleen D. Vohs; Brandon J. Schmeichel; Sophie Lohmann; Quentin F. Gronau"
+    },
+    {
+      "doi": "10.3758/s13414-017-1408-4",
+      "title": "Cognitive control in media multitaskers: Two replication studies and a meta-Analysis",
+      "year": 2017,
+      "venue": "Attention Perception & Psychophysics",
+      "cites": 158,
+      "authors": "Wisnu Wiradhany; Mark R. Nieuwenstein"
+    }
+  ],
+  "missing": [
+    "10.1016/S1364-6613(03)00105-7",
+    "10.1073/pnas.0900241106",
+    "10.1038/s41562-020-0854-6",
+    "10.1177/0956797611420728",
+    "10.1073/pnas.0609334104"
+  ]
+}
